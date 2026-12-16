@@ -10,7 +10,10 @@
 
 ![Units](https://img.shields.io/badge/UNITS-05-blueviolet?style=for-the-badge)
 ![Hours](https://img.shields.io/badge/LECTURE_HOURS-38-blue?style=for-the-badge)
-![Status](https://img.shields.io/badge/PPT_LIBRARY-COMPLETE-success?style=for-the-badge)
+
+![PPT](https://img.shields.io/badge/PowerPoint-05_Ready-D24726?style=for-the-badge)
+![PDF](https://img.shields.io/badge/PDF-05_Ready-EA0000?style=for-the-badge)
+![Status](https://img.shields.io/badge/Availability-100%25-success?style=for-the-badge)
 
 ## 👨‍🏫 Mr. Sagar Mahajan Sir
 
@@ -23,82 +26,100 @@
 
 ---
 
-## 📚 Unit-wise Presentation Library
+## 📚 Unit-wise Digital Learning Library
 
-> 💡 Select your unit and click the Download PPT button to access the lecture presentation.
+> 💡 **Dear Students,** choose your preferred format to download the study material.
+>
+> 🟠 **PPT** — Classroom presentations and conceptual learning.
+>
+> 🔴 **PDF** — Mobile reading, quick revision and examination preparation.
 
-| Unit | Topic | Hours | Study Material |
-|:----:|:------|:-----:|:--------------:|
-| 📘 **I** | Basics of Software Testing | 06 | [![Download](https://img.shields.io/badge/Download-PPT-0078D4?style=for-the-badge&logo=github)](https://github.com/SirSagarMahajan/23UAIOEL3602X-STQA/raw/refs/heads/main/01-PPTs/UNIT%201_Basics%20of%20Software%20Testing.ppt) |
-| 📗 **II** | Testing Methods | 08 | [![Download](https://img.shields.io/badge/Download-PPT-16A34A?style=for-the-badge&logo=github)](https://github.com/SirSagarMahajan/23UAIOEL3602X-STQA/raw/refs/heads/main/01-PPTs/Unit%202_Testing%20Methods.ppt) |
-| 📙 **III** | Quality Assurance | 09 | [![Download](https://img.shields.io/badge/Download-PPT-EA580C?style=for-the-badge&logo=github)](https://github.com/SirSagarMahajan/23UAIOEL3602X-STQA/raw/refs/heads/main/01-PPTs/UNIT%203_Quality%20Assurance.ppt) |
-| 📕 **IV** | Acceptance Testing & Software Quality | 09 | [![Download](https://img.shields.io/badge/Download-PPT-DC2626?style=for-the-badge&logo=github)](https://github.com/SirSagarMahajan/23UAIOEL3602X-STQA/raw/refs/heads/main/01-PPTs/UNIT%204_Acceptance%20Testing%20%26%20Software%20Quality.ppt) |
-| 📓 **V** | Software Quality Tools | 06 | [![Download](https://img.shields.io/badge/Download-PPT-7C3AED?style=for-the-badge&logo=github)](https://github.com/SirSagarMahajan/23UAIOEL3602X-STQA/raw/refs/heads/main/01-PPTs/Unit%205_Software%20Quality%20Tools.ppt) |
-| | **Total** | **38** | ✅ **All Available** |
+| Unit | Topic | Hours | PowerPoint | PDF |
+|:---:|:------|:---:|:---:|:---:|
+| 📘 **I** | Basics of Software Testing | 06 | [![PPT](https://img.shields.io/badge/Download-PPT-EA580C?style=for-the-badge)](https://github.com/SirSagarMahajan/23UAIOEL3602X-STQA/raw/refs/heads/main/01-PPTs/UNIT%201_Basics%20of%20Software%20Testing.ppt) | [![PDF](https://img.shields.io/badge/Download-PDF-DC2626?style=for-the-badge)](https://github.com/SirSagarMahajan/23UAIOEL3602X-STQA/raw/refs/heads/main/01-PPTs/UNIT%201_Basics%20of%20Software%20Testing.pdf) |
+| 📗 **II** | Testing Methods | 08 | [![PPT](https://img.shields.io/badge/Download-PPT-EA580C?style=for-the-badge)](https://github.com/SirSagarMahajan/23UAIOEL3602X-STQA/raw/refs/heads/main/01-PPTs/Unit%202_Testing%20Methods.ppt) | [![PDF](https://img.shields.io/badge/Download-PDF-DC2626?style=for-the-badge)](https://github.com/SirSagarMahajan/23UAIOEL3602X-STQA/raw/refs/heads/main/01-PPTs/Unit%202_Testing%20Methods.pdf) |
+| 📙 **III** | Quality Assurance | 09 | [![PPT](https://img.shields.io/badge/Download-PPT-EA580C?style=for-the-badge)](https://github.com/SirSagarMahajan/23UAIOEL3602X-STQA/raw/refs/heads/main/01-PPTs/UNIT%203_Quality%20Assurance.ppt) | [![PDF](https://img.shields.io/badge/Download-PDF-DC2626?style=for-the-badge)](https://github.com/SirSagarMahajan/23UAIOEL3602X-STQA/raw/refs/heads/main/01-PPTs/UNIT%203_Quality%20Assurance.pdf) |
+| 📕 **IV** | Acceptance Testing & Software Quality | 09 | [![PPT](https://img.shields.io/badge/Download-PPT-EA580C?style=for-the-badge)](https://github.com/SirSagarMahajan/23UAIOEL3602X-STQA/raw/refs/heads/main/01-PPTs/UNIT%204_Acceptance%20Testing%20%26%20Software%20Quality.ppt) | [![PDF](https://img.shields.io/badge/Download-PDF-DC2626?style=for-the-badge)](https://github.com/SirSagarMahajan/23UAIOEL3602X-STQA/raw/refs/heads/main/01-PPTs/UNIT%204_Acceptance%20Testing%20%26%20Software%20Quality.pdf) |
+| 📓 **V** | Software Quality Tools | 06 | [![PPT](https://img.shields.io/badge/Download-PPT-EA580C?style=for-the-badge)](https://github.com/SirSagarMahajan/23UAIOEL3602X-STQA/raw/refs/heads/main/01-PPTs/Unit%205_Software%20Quality%20Tools.ppt) | [![PDF](https://img.shields.io/badge/Download-PDF-DC2626?style=for-the-badge)](https://github.com/SirSagarMahajan/23UAIOEL3602X-STQA/raw/refs/heads/main/01-PPTs/Unit%205_Software%20Quality%20Tools.pdf) |
+| | **Total** | **38** | ✅ **5/5** | ✅ **5/5** |
 
 ---
 
 ## 🎯 Your Learning Journey
 
-| Unit | What You Will Learn |
-|:----:|:--------------------|
-| 🔍 I | Understand software defects, testing principles and the importance of software quality. |
-| 🧪 II | Explore testing methods, white-box testing, black-box testing and test case design. |
-| 🛡️ III | Understand quality assurance, quality control and process improvement. |
-| ✅ IV | Explore acceptance testing and evaluate software quality from a user's perspective. |
-| 🛠️ V | Discover software quality tools and techniques for continuous improvement. |
+| Unit | Learning Focus |
+|:----:|:---------------|
+| 🔍 I | Software defects, testing fundamentals and testing principles |
+| 🧪 II | White-box testing, black-box testing and test case design |
+| 🛡️ III | Quality assurance, quality control and process improvement |
+| ✅ IV | Acceptance testing and software quality evaluation |
+| 🛠️ V | Software quality tools and continuous improvement |
 
 ---
 
 ## 🤖 Software Testing in the AI Era
 
-Explore how Artificial Intelligence is transforming software quality engineering.
+| Traditional Activity | AI-Assisted Application |
+|:---------------------|:------------------------|
+| 📝 Test Case Design | Automated test case generation |
+| 🐞 Defect Analysis | Defect classification and prediction |
+| ⚙️ Regression Testing | Risk-based test prioritisation |
+| 🔧 Script Maintenance | Self-healing automation |
+| 🔍 Code Review | AI-assisted defect identification |
+| 📊 Quality Analysis | Predictive quality analytics |
 
-- 🧠 AI-Assisted Test Case Generation
-- 🐞 Intelligent Defect Prediction
-- ⚙️ Automated Regression Testing
-- 📊 Predictive Quality Analytics
-- 🔍 AI-Assisted Code Review
-- 🚀 Self-Healing Test Automation
-
----
-
-## 💡 How to Study This Subject
-
-1. 📥 Download the unit presentation.
-2. 📖 Understand the fundamental concepts.
-3. 🌍 Connect concepts with real-world applications.
-4. 🧪 Design your own test cases.
-5. 🐞 Identify defects in everyday applications.
-6. 🤖 Explore AI-assisted testing techniques.
-7. ✍️ Revise concepts before examinations.
+> AI can suggest tests and identify patterns. Engineers remain responsible for validating expected results and assessing risks.
 
 ---
 
-## 🧩 A Challenge for Future Test Engineers
+## 🧩 Think Like a Tester
 
 An e-commerce application offers **FREE DELIVERY** on orders of ₹500 and above.
 
-Which test cases would you execute?
+A developer implements the following logic.
 
-| Order Amount | Expected Result |
-|:------------:|:---------------:|
-| ₹499 | Paid Delivery |
-| ₹500 | Free Delivery |
-| ₹501 | Free Delivery |
+    if amount > 500:
+        print("Free Delivery")
+    else:
+        print("Paid Delivery")
+
+**Can you identify the defect?**
 
 <details>
-<summary>💡 Click here to explore the testing technique</summary>
+<summary>💡 Reveal the Solution</summary>
 
-### Boundary Value Analysis (BVA)
+### Boundary Value Analysis
 
-Defects frequently occur at the boundaries of input ranges.
+| Order Amount | Expected Result | Actual Result | Status |
+|:------------:|:---------------:|:-------------:|:------:|
+| ₹499 | Paid | Paid | ✅ Pass |
+| ₹500 | Free | Paid | ❌ Fail |
+| ₹501 | Free | Free | ✅ Pass |
 
-Testing values immediately below, exactly at and immediately above the boundary helps identify such defects.
+The developer used `>` instead of `>=`.
+
+The correct implementation is
+
+    if amount >= 500:
+        print("Free Delivery")
+    else:
+        print("Paid Delivery")
 
 **A single missing equals sign can affect thousands of customers.**
 
 </details>
+
+---
+
+## 📖 How to Study This Subject
+
+- 📥 Download the presentation.
+- 🧠 Understand the fundamental concepts.
+- 🌍 Connect concepts with real-world applications.
+- 🧪 Design your own test cases.
+- 🐞 Identify defects in everyday applications.
+- 🤖 Explore AI-assisted testing.
+- 📝 Revise using the PDF material.
 
 ---
 
@@ -112,9 +133,9 @@ Testing values immediately below, exactly at and immediately above the boundary 
 
 ---
 
-### 👨‍🏫 Prepared by Mr. Sagar Mahajan Sir
+## 👨‍🏫 Mr. Sagar Mahajan Sir
 
-Assistant Professor | CSE (Artificial Intelligence)
+**Assistant Professor | CSE (Artificial Intelligence)**
 
 [🌐 Student Learning Portal](https://sirsagarmahajan.github.io/) •
 [▶️ YouTube Channel](https://www.youtube.com/@SirSagarMahajan) •
@@ -122,7 +143,7 @@ Assistant Professor | CSE (Artificial Intelligence)
 
 ---
 
-**Learn • Understand • Excel**
+### Learn • Understand • Excel
 
 Made with ❤️ for my students.
 
